@@ -11,3 +11,6 @@
 
 ## Лабораторна робота № 2
 У каталозі Library/Models описано модель Book та перелік BookFormat. База даних і форми введення ще не реалізовані. Для перевірки виконайте `dotnet build` у каталозі застосунку Library (де міститься Library.csproj).
+
+## ЛР 3 — EF Core і SQLite
+Контекст LibraryContext, таблиця Books, фабрика контекстів, QuickGrid. Для створення міграції та бази виконайте `powershell -ExecutionPolicy Bypass -File .\Setup-LR03.ps1` з кореня проєкту. Файл library.db не додається до Git; файли Migrations додаються.
